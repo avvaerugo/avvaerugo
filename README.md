@@ -1,5 +1,6 @@
 ![blinkiesCafe-X6](https://github.com/user-attachments/assets/aced3c3c-901c-40d7-b3f0-851470d3594f) <br>
 Hello! I'm Avvaerugo. I make things sometimes, and that's pretty awesome. <br>
+I'm not entirely sure what I want to do with my career, as I am in the awkward wedge between artistic endeavors and programming, but I am excited to see what future opportunities could realistically combine these two things (and ideally make more than 2 bucks an hour :P), so if you have opportunities like that I might be interested! <br>
 ### Skills: <br>
 [![My Skills](https://skillicons.dev/icons?i=java,py,vscode,blender&perline=5)](https://skillicons.dev) <br>
 
